@@ -1,98 +1,86 @@
 {
   "window": 200,
   "data_info": {
-    "n_issues": 8840,
+    "n_issues": 8841,
     "first": "2002001",
-    "last": "2026334"
+    "last": "2026335"
   },
   "pool_size": 9053550,
   "chosen": [
     {
       "digit": 0,
-      "formula": "3*S2+3*d12+2*sh+1",
+      "formula": "2*g2+3*md+2*bsg2+3",
       "hits": 85
     },
     {
       "digit": 2,
-      "formula": "2*b3+1*sum3+1*bp+7",
-      "hits": 86
+      "formula": "1*s3+2*mn+2*bs+1",
+      "hits": 88
     },
     {
-      "digit": 5,
-      "formula": "1*s3+2*bsg2+2*dS+7",
-      "hits": 89
+      "digit": 4,
+      "formula": "1*s3+2*bp+1",
+      "hits": 85
     },
     {
-      "digit": 6,
+      "digit": 8,
       "formula": "2*s+2*s3+3*db+5",
       "hits": 85
     },
     {
       "digit": 9,
-      "formula": "1*s3+2*mn+2*bs+1",
-      "hits": 88
+      "formula": "3*dsum+1*ds+1*dS+4",
+      "hits": 85
     }
   ],
-  "chosen_rate": 93.5,
-  "chosen_hits": 187,
+  "chosen_rate": 95.0,
+  "chosen_hits": 190,
   "cand_digits": [
     0,
-    1,
     2,
-    3,
+    4,
     5,
     6,
-    7,
     8,
     9
   ],
   "cand_hits": {
     "0": 85,
-    "1": 86,
-    "2": 86,
-    "3": 85,
-    "5": 89,
-    "6": 85,
-    "7": 84,
-    "8": 83,
-    "9": 88
+    "2": 88,
+    "4": 85,
+    "5": 85,
+    "6": 88,
+    "8": 85,
+    "9": 85
   },
   "digit_best": {
     "0": {
-      "formula": "3*S2+3*d12+2*sh+1",
+      "formula": "2*g2+3*md+2*bsg2+3",
       "hits": 85
     },
-    "1": {
-      "formula": "2*bp+1*d13+1*bsg2+1",
-      "hits": 86
-    },
     "2": {
-      "formula": "2*b3+1*sum3+1*bp+7",
-      "hits": 86
+      "formula": "1*s3+2*mn+2*bs+1",
+      "hits": 88
     },
-    "3": {
-      "formula": "3*s2+2*g2+2*bsg2+7",
+    "4": {
+      "formula": "1*s3+2*bp+1",
       "hits": 85
     },
     "5": {
-      "formula": "1*s3+2*bsg2+2*dS+7",
-      "hits": 89
+      "formula": "3*s2+3*bs+2*ds+7",
+      "hits": 85
     },
     "6": {
+      "formula": "1*s3+2*bsg2+2*dS+7",
+      "hits": 88
+    },
+    "8": {
       "formula": "2*s+2*s3+3*db+5",
       "hits": 85
     },
-    "7": {
-      "formula": "1*s3+2*so+1",
-      "hits": 84
-    },
-    "8": {
-      "formula": "3*b+3*gL+2*ds+1",
-      "hits": 83
-    },
     "9": {
-      "formula": "1*s3+2*mn+2*bs+1",
-      "hits": 88
+      "formula": "3*dsum+1*ds+1*dS+4",
+      "hits": 85
     }
   }
 }
