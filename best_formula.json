@@ -1,40 +1,40 @@
 {
   "window": 200,
   "data_info": {
-    "n_issues": 8849,
+    "n_issues": 8850,
     "first": "2002001",
-    "last": "2026343"
+    "last": "2026344"
   },
   "pool_size": 9053550,
   "chosen": [
     {
-      "digit": 0,
-      "formula": "2*s+2*s3+3*db+5",
+      "digit": 1,
+      "formula": "3*g2+3*S+3*dsum+5",
       "hits": 84
     },
     {
       "digit": 2,
-      "formula": "1*s3+2*mn+2*bs+1",
-      "hits": 89
+      "formula": "2*s2+1*gp+1*d13+3",
+      "hits": 86
     },
     {
-      "digit": 5,
-      "formula": "3*s2+3*bs+2*ds+7",
-      "hits": 84
+      "digit": 6,
+      "formula": "2*S3+3*db+1*gpr+1",
+      "hits": 86
     },
     {
-      "digit": 7,
-      "formula": "2*b+1*g3+1*d13+3",
-      "hits": 85
+      "digit": 8,
+      "formula": "3*dsum+1*ds+1*dS+4",
+      "hits": 86
     },
     {
       "digit": 9,
-      "formula": "3*g2+3*S+3*dsum+5",
-      "hits": 84
+      "formula": "1*s3+2*mn+2*bs+1",
+      "hits": 90
     }
   ],
-  "chosen_rate": 94.0,
-  "chosen_hits": 188,
+  "chosen_rate": 95.0,
+  "chosen_hits": 190,
   "cand_digits": [
     0,
     1,
@@ -48,57 +48,57 @@
     9
   ],
   "cand_hits": {
-    "0": 84,
-    "1": 85,
-    "2": 89,
-    "3": 84,
-    "4": 86,
+    "0": 83,
+    "1": 84,
+    "2": 86,
+    "3": 86,
+    "4": 84,
     "5": 84,
     "6": 86,
-    "7": 85,
-    "8": 83,
-    "9": 84
+    "7": 83,
+    "8": 86,
+    "9": 90
   },
   "digit_best": {
     "0": {
-      "formula": "2*s+2*s3+3*db+5",
-      "hits": 84
+      "formula": "2*sum4+2*So+3*bpr+2",
+      "hits": 83
     },
     "1": {
-      "formula": "2*s2+1*gp+1*d13+3",
-      "hits": 85
+      "formula": "3*g2+3*S+3*dsum+5",
+      "hits": 84
     },
     "2": {
-      "formula": "1*s3+2*mn+2*bs+1",
-      "hits": 89
-    },
-    "3": {
-      "formula": "3*S2+3*d12+2*sh+1",
-      "hits": 84
-    },
-    "4": {
-      "formula": "2*S3+3*db+1*gpr+1",
+      "formula": "2*s2+1*gp+1*d13+3",
       "hits": 86
     },
-    "5": {
-      "formula": "3*s2+3*bs+2*ds+7",
-      "hits": 84
-    },
-    "6": {
+    "3": {
       "formula": "1*s3+2*bsg2+2*dS+7",
       "hits": 86
     },
-    "7": {
+    "4": {
       "formula": "2*b+1*g3+1*d13+3",
-      "hits": 85
+      "hits": 84
     },
-    "8": {
+    "5": {
+      "formula": "3*b+1*d1+2*d13+1",
+      "hits": 84
+    },
+    "6": {
+      "formula": "2*S3+3*db+1*gpr+1",
+      "hits": 86
+    },
+    "7": {
       "formula": "2*s3+2*P2+1*sp+3",
       "hits": 83
     },
+    "8": {
+      "formula": "3*dsum+1*ds+1*dS+4",
+      "hits": 86
+    },
     "9": {
-      "formula": "3*g2+3*S+3*dsum+5",
-      "hits": 84
+      "formula": "1*s3+2*mn+2*bs+1",
+      "hits": 90
     }
   }
 }
